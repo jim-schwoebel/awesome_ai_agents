@@ -567,6 +567,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Visualwebarena](https://github.com/web-arena-x/visualwebarena) - VisualWebArena is a benchmark for multimodal agents.
 - [Weblinx](https://github.com/McGill-NLP/weblinx) - WebLINX is a benchmark for building web navigation agents with conversational capabilities
 
+- [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Maintainer-published benchmark and replay player for structured AI-generated explanations and drawing instructions.
 ### Datasets 
 - [Aart-Ai-Safety-Dataset](https://github.com/xxxx-dddd/aart-ai-safety-dataset) - AART - AI-Assisted Red-Teaming with Diverse Data Generation for New LLM-powered Applications
 - [Abstractive-Summarizer-On-Cnn_Dailymail-Dataset.](https://github.com/pkounoudis/Abstractive-Summarizer-on-cnn_dailymail-dataset.) - A small T5 LLM finetuned for text summarization.
