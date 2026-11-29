@@ -677,6 +677,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Advanced-Logic-Reason-Idea-And-Learning-Algorithms](https://github.com/Brionengine/Advanced-logic-reason-idea-and-learning-algorithms) - InfiniteMind is an open-source AI project designed to create an intelligent agent capable of learning from experiences, building a compre…
 - [Agent-](https://github.com/drraghavendra/Agent-) - Create, deploy, and manage AI agents on Solana using our decentralized platform. Powered by Rig, Rust, and ARC tokens.
 - [Agent-Accelerator](https://github.com/j3bruins/agent-accelerator) - Create, deploy, and manage AI agents on Solana using our decentralized platform. Powered by Rig, Rust, and ARC tokens.
+- [Agent-Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents: deploy agent runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm, talk to agents in Slack, Teams, Telegram, Discord or email, and record every conversation, tool call, log and cost.
 - [Agent-Ops](https://github.com/rbisoi/agent-ops) - Developing an ai framework to deploy agents in production
 - [Agentgpt](https://github.com/reworkd/AgentGPT) - 🤖 Assemble, configure, and deploy autonomous AI Agents in your browser.
 - [Agentgpt](https://github.com/alicayan008/AgentGPT) - Assemble, configure, and deploy autonomous AI Agents in your browser.
