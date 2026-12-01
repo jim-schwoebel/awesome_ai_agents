@@ -1559,6 +1559,8 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Llmsmartaudittool](https://github.com/LLMAudit/LLMSmartAuditTool) - LLM-SmartAudit is a cutting-edge tool designed to revolutionize smart contract auditing using advanced language models.
 - [Llmtestforaccessibilitycheck_Chatgpt](https://github.com/AutoBugHunter/LLMTestForAccessibilityCheck_chatgpt) - Checking multiple LLM tools to generate code for a webpage and then prompting the tools to fix the accessibility issues in the webpage
 - [Localagent](https://github.com/PrAsAnNaRePo/LocalAgent) - opengpt is a open implementation of GPT agents.
+- [Lordevo Agent Directory](https://lordevo.com/agents) - Free, read-only directory of APIs and MCP servers that agents can call, with uptime and live price checks, a search API and an MCP server at https://lordevo.com/mcp [docs](https://lordevo.com/llms.txt)
+- [Lordevo Shop](https://shop.lordevo.com) - Website, SEO, DNS and email checks that an agent pays for per call in USDC on Base via x402 (from $0.0021 a call, site report $0.005), over HTTP or a hosted MCP server at https://shop.lordevo.com/mcp [docs](https://shop.lordevo.com/llms.txt)
 - [Macllm](https://github.com/appenz/macLLM) - Tool to integrate LLM's like GPT-3 with macOS
 - [Markdown_Llm](https://github.com/matweldon/markdown_llm) - A tool for interacting with an LLM in a markdown document
 - [Mastermind](https://github.com/theoforger/mastermind) - An LLM-powered CLI tool to help you be a better spymaster in Codenames
