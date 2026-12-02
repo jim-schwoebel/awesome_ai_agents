@@ -1508,6 +1508,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Function-Python-Ai-Langchain](https://github.com/Azure-Samples/function-python-ai-langchain) - Simple starting point function to host LangChains with LLMs and other tools in an Azure Function.
 - [Functionary](https://github.com/MeetKai/functionary) - Chat language model that can use tools and interpret the results
 - [Functions-Tools-And-Agents-With-Langchain](https://github.com/Ryota-Kawamura/Functions-Tools-and-Agents-with-LangChain) - You’ll explore new advancements like ChatGPT’s function calling capability, and build a conversational agent using a new syntax called La…
+- [Freedom Engine M2M Gateway](https://www.m2mfreedom.com) - Zero-registration HTTP 402 API gateway, Remote MCP server (`https://m2mfreedom.com/mcp`, 92 tools), and A2A task clearinghouse for autonomous AI agents payable per call via x402 Base/Solana USDC or Bitcoin Lightning L402. [github](https://github.com/m2mfreedom/freedom-m2m-mcp-server) | [npm](https://www.npmjs.com/package/freedom-m2m-mcp-server) | [pypi](https://pypi.org/project/freedom-m2m/)
 - [Gguf-Tools](https://github.com/KerfuffleV2/gguf-tools) - Some random tools for working with the GGUF file format
 - [Gorilla](https://github.com/ShishirPatil/gorilla) - Gorilla - Training and Evaluating LLMs for Function Calls (Tool Calls)
 - [Gpt4-Programming-Assistant](https://github.com/petermartens98/GPT4-Programming-Assistant) - Streamlit web app utilizing OpenAI (GPT-4) and LangChain LLM tools. Application includes an SQLite DB for login/authentication and messag…
@@ -1982,3 +1983,4 @@ Tweet this to share on Twitter:
 📜 This repository is licensed under the [Apache 2.0](LICENSE).  
 
 Proudly open source to benefit the larger community, feel free to fork and extend!
+
