@@ -1587,6 +1587,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Rag-On-Gcp-With-Vertexai](https://github.com/BastinFlorian/RAG-on-GCP-with-VertexAI) - Create a Chatbot app on your own data with GCP tools
 - [Ragelo](https://github.com/zetaalphavector/RAGElo) - RAGElo is a set of tools that helps you selecting the best RAG-based LLM agents by using an Elo ranker
 - [Rageval](https://github.com/gomate-community/rageval) - Evaluation tools for Retrieval-augmented Generation (RAG) methods.
+- [RailCall](https://railcall.ai) - Local-first and metered multi-model AI agent router with Apple Silicon Ollama execution, 500+ sandboxed micro-programs, and Ed25519-signed per-task cost receipts [website](https://railcall.ai)
 - [Recruitpilot](https://github.com/jaredkirby/RecruitPilot) - A set of AI tools to automate resume scoring and generate interview questions.
 - [Redlite](https://github.com/innodatalabs/redlite) - Opinionated tool for benchmarking Conversational Language Models
 - [Remarkable-2-Llm](https://github.com/99x-incubator/remarkable-2-llm) - Integrating LLMs into reMarkable could unlock transformative features like auto-completion, grammar/style corrections, contextual suggest…
