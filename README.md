@@ -699,6 +699,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Ai-Agent-Ui](https://github.com/Linzo99/ai-agent-ui) - UI Template for a chatbot agent created Llama Deploy (LlamaIndex Workflow)
 - [Ai-Agents](https://github.com/Bilalkhan4086/ai-agents) - This repo is for learning how to deploy ai agent with langgraph on langgraph cloud.
 - [Ai-Agents-For-Networking](https://github.com/mkular/AI-Agents-For-Networking) - AI agents for network deployment, configuration and monitoring
+- [Ai-Agents-On-Live-Data](https://github.com/rhutula-jadhav/ai-agents-on-live-data) - Six rules for running AI agents safely on live business data: small batches, verify every "done", never edit the original, exact names, human approval for anything irreversible, and a change log.
 - [Ai-Onchain-Agent](https://github.com/Patrick-Ehimen/AI-OnChain-Agent) - A powerful tool designed to interact with blockchain networks, specifically tailored for EVM chains. It leverages OpenAI's GPT-4o-mini mo…
 - [Ai-Powered-Chatbot-Generator](https://github.com/Rushi-code1/AI-Powered-Chatbot-Generator) - "Developed an AI-powered chatbot generator designed to create custom, conversational agents tailored for diverse industries. Utilized nat…
 - [Ai-Toolbox](https://github.com/eranco74/AI-Toolbox) - A set of AI-driven tools designed to assist in creating, training, and deploying AI agents across different workflows.
