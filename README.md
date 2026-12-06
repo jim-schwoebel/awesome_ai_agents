@@ -671,6 +671,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Vlm_Databuilder](https://github.com/tensorsense/vlm_databuilder) - This SDK generates datasets for training Video LLMs from youtube videos.
 - [Voice datasets](https://github.com/jim-schwoebel/voice_datasets) - A comprehensive list of open-source datasets for voice and sound computing (95+ datasets).
 - [Zero-Shot-Automatic-Annotation-Using-Llm-Generated-Datasets](https://github.com/ranzosap/Zero-Shot-Automatic-Annotation-using-LLM-Generated-Datasets) - Best.pt is the YOLO11n-seg model trained on LLM generated Images where we automatically labelled the apple masks using YOLO11-SAMv2 fusion approach on zero shot.
+- [Contractor Phone Coverage & Answering Service Pricing Datasets (OnCrew)](https://github.com/Quirk6/contractor-phone-coverage-benchmark-2026) - Open CC-BY-4.0 datasets auditing 7,749 US home-service contractor websites and 74 answering-service/voice-AI pricing ladders, plus 60-question emergency voice-agent intake scripts ([OnCrew](https://oncrew.ai)).
 
 ### Deployment
 - [Accident-Simulation](https://github.com/chuajiesheng/accident-simulation) - Allocating resources to a accident scenario in real-time is a difficult challenge. This project aims to create a simulation playground wh…
