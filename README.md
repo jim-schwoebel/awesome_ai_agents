@@ -1517,6 +1517,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Howtofinetunellama3.1](https://github.com/Rs-py/HowToFineTuneLlama3.1) - Quick tutorial showing how to fine-tune Llama3.1 with nothing but free tools and text data. All code included in ipynb. For a step by ste…
 - [Humanizer PRO](https://texthumanizer.pro) - AI-powered text humanization tool with 3 modes (Stealth, Academic, SEO), AI detection scanner, MCP integration for ChatGPT/Claude, and RESTful API access [website](https://texthumanizer.pro) | [github](https://github.com/khadinakbaronline/humanizer-pro-mcp) | [smithery](https://smithery.ai/servers/khadin-akbar/humanizer-pro)
 - [Icodes](https://github.com/a115/iCODES) - LLM-powered Git archeology tool (a.k.a. Intelligent Commit Ontology Distiller and Enhanced Search)
+- [IMBA-Wallet-Agent-MCP](https://github.com/IMBAwallet/agent-mcp) - Official Ed25519 REST API and MCP server enabling AI agents to issue virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), and ~20,000 digital gift cards funded in USDT.
 - [Indie-Hacker-Tools-Plus](https://github.com/XiaomingX/indie-hacker-tools-plus) - 为独立开发者准备的精选技术栈和工具仓库来了！这里有你最需要的工具，帮你提升开发效率、节约成本，最重要的是——这些工具都是市场上热门的，经过验证的。🚀A curated collection of tech stacks and tools tailored for inde…
 - [Intellichunk](https://github.com/cckalen/intellichunk) - Go Based Lightweight RAG / LLM Tool with CLI + API
 - [Job-Webscraper](https://github.com/Prvargas/job-webscraper) - LLM API-Powered Job Listings Data Cleaning Tool - Showcase for Data Scientists
