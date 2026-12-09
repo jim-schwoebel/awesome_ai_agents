@@ -1573,6 +1573,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Nano-Bots](https://github.com/icebaker/nano-bots) - Repository for Nano Bots' Cartridges - small, AI-powered bots that can be easily shared as a single file, designed to support multiple pro…
 - [Nano-Bots-Api](https://github.com/icebaker/nano-bots-api) - HTTP API for Nano Bots - small, AI-powered bots that can be easily shared as a single file, designed to support multiple providers such as…
 - [Notiongpt](https://github.com/Suiwan/notionGPT) - NotionGPT, a practical tool built on top of ChatGPT large language model, make it your note-taking assistant!
+- [OLEG-x402-Audit-Tools](https://x402.fored.id) - 160+ zero-key pay-per-call Base USDC micro-API routes and a Streamable HTTP remote MCP server (`https://x402.fored.id/mcp`) for automated security, DNS/TLS, and smart-contract audits [website](https://x402.fored.id) | [audit](https://fored.id/audit)
 - [Ollama-Mcp-Bridge](https://github.com/patruff/ollama-mcp-bridge) - Bridge between Ollama and MCP servers, enabling local LLMs to use Model Context Protocol tools
 - [Open-Webui-Tools](https://github.com/Haervwe/open-webui-tools) - a Repository of Open-WebUI tools to use with your favourite LLMs
 - [Openai-Tools](https://github.com/tipani86/OpenAI-Tools) - Toolkit to get the most out of your OpenAI Account
