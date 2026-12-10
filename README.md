@@ -123,6 +123,7 @@ Below are some popular categories and examples of how AI agents can make an impa
 - **AI Docs Agents** - Agents specialized in document processing and content generation.  
 - **AI Security** - Intelligent systems to enhance security through threat detection and prevention.  
 - **AI Shopping Agents** - Assist shoppers with recommendations, searches, and purchasing.  
+- **Career AI Agents** - Search jobs, tailor ATS resumes and cover letters, and apply with approval. [CareerBoom](https://careerboom.ai).  
 - **AI Video Agents** - Automate video creation, editing, and personalization with AI.  
 - **Authentication Agents** - Secure identity verification and authentication processes with AI.  
 - **Coding Agent** - AI agents designed to write and debug code efficiently.
