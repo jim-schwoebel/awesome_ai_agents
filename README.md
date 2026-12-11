@@ -1596,6 +1596,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Selenium-Agent](https://github.com/ahmadrosid/selenium-agent) - LLM agent using selenium as a tool. Have fun!
 - [Simple-Llm-Exporter](https://github.com/realityinspector/simple-llm-exporter) - a tool to export entire scripts to a text file with a file tree and description, for exporting to llm's
 - [SkillLite](https://github.com/EXboys/skilllite) - A lightweight, zero-dependency runtime for the agentsskills protocol that enables AI agents to securely execute portable skills locally. Written in Rust with native OS sandboxing, millisecond cold starts, single binary deployment [github](https://github.com/EXboys/skilllite)
+- [SkyAccess](https://skyaccess.com) - Hosted MCP server for private jet empty legs. Search live empty leg flights, get charter price estimates, and submit booking requests. Free, no API key. [github](https://github.com/sky-access/skyaccess-mcp)
 - [Smart_Fault_Injector_Llm](https://github.com/JiaHuann/Smart_Fault_Injector_LLM) - Intelligent kernel error injection/testing tool based on large model and eBPF.(基于大模型和eBPF的智能化kernel错误注入、测试工具)
 - [Speech-To-Code](https://github.com/dharllc/speech-to-code) - llm assisted development tools
 - [Speechless](https://github.com/uukuguy/speechless) - LLM based agents with proactive interactions, long-term memory, external tool integration, and local deployment capabilities.
