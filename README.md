@@ -31,6 +31,7 @@ Dive in, learn, collaborate, and build the next generation of AI agents.
 
 ## 🎉 Upcoming Event: Agents Connect Conference
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 <div align="center">
 
 ### **Agents Connect: The All-Demo Conference**
