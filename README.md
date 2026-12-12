@@ -1495,6 +1495,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Dingo](https://github.com/DataEval/dingo) - Dingo - A Comprehensive Data Quality Evaluation Tool
 - [Discovai-Crawl](https://github.com/DiscovAI/DiscovAI-crawl) - 🕷️ DiscovAI Crawl API(🚧 Work in Progress 🚧) - A powerful web scraping solution for AI tools and vector databases. Extract clean HTML, gene…
 - [Docgenie](https://github.com/we-festify/docgenie) - Docgenie is a command-line tool that leverages the power of large language models (LLMs) to automatically generate comprehensive document…
+- [DomainSense](https://github.com/FlicLabs/domainsense-mcp) - Zero-auth Streamable HTTP MCP server and Agent Skill for live IANA RDAP & Cloudflare DoH domain lookups, 1,435+ IANA TLD Atlas, 4-domain comparison, Verisign DNIB market pulse, and programmatic Stripe Checkout for Concierge Acquisition ($149) or Pro Monitoring ($19/mo). [github](https://github.com/FlicLabs/domainsense-mcp) | [website](https://domainsense.org)
 - [Draft](https://github.com/quchangle1/DRAFT) - The implementation for the paper - From Exploration to Mastery - Enabling LLMs to Master Tools via Self-Driven Interactions.
 - [Ds-Llm-Webui](https://github.com/DocShotgun/ds-llm-webui) - A simple tool-use assistant for local LLMs powered by TabbyAPI
 - [Ducky](https://github.com/ParthSareen/ducky) - Local AI pair programming tool
