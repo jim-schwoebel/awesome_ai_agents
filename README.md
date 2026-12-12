@@ -1562,6 +1562,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Macllm](https://github.com/appenz/macLLM) - Tool to integrate LLM's like GPT-3 with macOS
 - [Markdown_Llm](https://github.com/matweldon/markdown_llm) - A tool for interacting with an LLM in a markdown document
 - [Mastermind](https://github.com/theoforger/mastermind) - An LLM-powered CLI tool to help you be a better spymaster in Codenames
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) and HTTP x402 Base Mainnet USDC router enabling AI agents to send real physical USPS mail (postcards, First-Class letters, Certified Mail + Electronic Return Receipt, checks, EDDM) and manage custom-domain email fleets. [github](https://github.com/FlicLabs/mcpmails-mcp) | [website](https://mcpmails.com)
 - [Metorial](https://github.com/metorial/metorial) - Connect AI agents to 600+ integrations with a single interface - OAuth, scaling, and monitoring included
 - [Mcp-Go](https://github.com/mark3labs/mcp-go) - A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources…
 - [Mcphost](https://github.com/mark3labs/mcphost) - A CLI host application that enables Large Language Models (LLMs) to interact with external tools through the Model Context Protocol (MCP).
@@ -1625,7 +1626,6 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Xemantic-Ai-Tool-Schema](https://github.com/xemantic/xemantic-ai-tool-schema) - Kotlin multiplatform AI/LLM tool use (function calling) JSON Schema generator
 - [Yahoo-Finance-Llm-Agent](https://github.com/ojasskapre/yahoo-finance-llm-agent) - The Yahoo Finance Agent is an application that combines OpenAI's LLMs, the Yahoo Finance Python library, and LangChain's tools to provide…
 - [Zahara-Litellm](https://github.com/LiquidAdTech/Zahara-LiteLLM) - Gen AI tools
-
 ### Workflows
 - [Abc-Classroom](https://github.com/earthlab/abc-classroom) - Tools to automate github classroom and autograding workflows
 - [Actions](https://github.com/Azure/actions) - Author and use Azure Actions to automate your GitHub workflows
