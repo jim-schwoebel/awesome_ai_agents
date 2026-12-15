@@ -1486,6 +1486,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Code-Interpreter-Api](https://github.com/leezhuuuuu/Code-Interpreter-Api) - Committed to being the best code interpreter in the world.
 - [Comfyui-Llm-Tools](https://github.com/pridkett/ComfyUI-llm-tools) - Helpful nodes for working with LLMs inside of ComfyUI
 - [Companion](https://github.com/rapmd73/Companion) - An AI-powered Discord bot blending playful conversation with smart moderation tools, adding charm and order to your server.
+- [Computer-Use-Mini](https://github.com/joenayer/computer-use-mini) - Open-source single Rust binary MCP server giving Claude, Cursor, Gemini, and ChatGPT full local desktop control and signed-in Chrome automation via one HTTPS URL (~8 MB idle RAM).
 - [Conversational-Agent-With-Qa-Tool](https://github.com/CharlesSQ/conversational-agent-with-QA-tool) - A custom chat agent implemented using Langchain, gpt-3.5 and Pinecone. Implements memory management for context, a custom prompt template…
 - [Cuesubplot](https://github.com/kleer001/cuesubplot) - procedural ai prompts and results
 - [Curategpt](https://github.com/monarch-initiative/curategpt) - LLM-driven curation assist tool
