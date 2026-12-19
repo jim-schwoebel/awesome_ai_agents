@@ -1765,6 +1765,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Metropolis-Nim-Workflows](https://github.com/NVIDIA/metropolis-nim-workflows) - Collection of reference workflows for building intelligent agents with NIMs
 - [Modin](https://github.com/modin-project/modin) - Modin - Scale your Pandas workflows by changing a single line of code
 - [Molecule-Action](https://github.com/gofrolist/molecule-action) - GitHub Action for running molecule as part of your workflows!
+- [N8N-Ai-Growth-Workflows-Lite](https://github.com/Owen7563stu/n8n-ai-growth-workflows-lite) - Free MIT n8n 1.x starter workflows for Hacker News buying-intent radar, public pricing monitoring, and B2B lead ICP qualification with optional MCP integration.
 - [N8N-Workflows](https://github.com/reorx/n8n-workflows) - My workflows for n8n automation
 - [Nactivity](https://github.com/zhangzihan/nactivity) - workflow engine activity activiti
 - [Ngx-I18Nsupport](https://github.com/martinroob/ngx-i18nsupport) - Some tooling to be used for Angular i18n workflows
