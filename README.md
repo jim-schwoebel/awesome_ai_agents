@@ -1626,6 +1626,8 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Yahoo-Finance-Llm-Agent](https://github.com/ojasskapre/yahoo-finance-llm-agent) - The Yahoo Finance Agent is an application that combines OpenAI's LLMs, the Yahoo Finance Python library, and LangChain's tools to provide…
 - [Zahara-Litellm](https://github.com/LiquidAdTech/Zahara-LiteLLM) - Gen AI tools
 
+- [SupaSEO-MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for AI coding agents: checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/page structure locally, plus optional SupaSEO cloud GEO tools.
+
 ### Workflows
 - [Abc-Classroom](https://github.com/earthlab/abc-classroom) - Tools to automate github classroom and autograding workflows
 - [Actions](https://github.com/Azure/actions) - Author and use Azure Actions to automate your GitHub workflows
