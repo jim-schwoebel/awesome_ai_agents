@@ -1581,6 +1581,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Plasmate](https://github.com/plasmate-labs/plasmate) - A browser engine built for AI agents that compiles HTML into a Semantic Object Model (SOM), providing 10x token compression vs raw HTML. V8 JS rendering, CDP compatibility, authenticated browsing, MCP server [github](https://github.com/plasmate-labs/plasmate) | [docs](https://docs.plasmate.app)
 - [Prelude](https://github.com/aerugo/prelude) - A very simple tool to build LLM prompts from your code repositories.
 - [Prophetfuzz](https://github.com/NASP-THU/ProphetFuzz) - [CCS'24] An LLM-based, fully automated fuzzing tool for option combination testing.
+- [PTALK](https://en.ptalkai.com/) - AI voice hardware OEM/ODM platform and multilingual conversational smart devices across nine languages, including the Wi-Fi PTALKALLRUN AI Photo Frame and Yibobo 4G AI Pocket Translator. [website](https://en.ptalkai.com/) | [llms.txt](https://en.ptalkai.com/llms.txt)
 - [Purplellama](https://github.com/meta-llama/PurpleLlama) - Set of tools to assess and improve LLM security.
 - [Qlora-Llm](https://github.com/michaelnny/QLoRA-LLM) - A simple custom QLoRA implementation for fine-tuning a language model (LLM) with basic tools such as PyTorch and Bitsandbytes, completely…
 - [Querying-Csvs-And-Plot-Graphs-With-Llms](https://github.com/SomyanshAvasthi/Querying-CSVs-and-Plot-Graphs-with-LLMs) - Leveraging Large Language Models (LLMs) to query CSV files and plot graphs transforms data analysis. This allows to interact with dataset…
