@@ -1273,6 +1273,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Kevlar-Anti-Leak-System-Prompts](https://github.com/CyberAlbSecOP/KEVLAR-Anti-Leak-System-Prompts) - Bullet-proof your custom GPT system prompt security with KEVLAR, the ultimate prompt protector against rules extraction, prompt injection…
 - [Linux-Security-Agent](https://github.com/microaisecurity/linux-security-agent) - Micro AI security agent
 - [Llm_Agents_Security](https://github.com/johnny22245/llm_agents_security) - This LLM agents deals with establishing AI security and safety.
+- [Mario Radar](https://github.com/SimplibotAI/mario-plugin) - Breach and flaw alerts for the services and packages a project depends on, read and fixed by the coding agent. Claude Code plugin, MCP server and GitHub Action.
 - [Minotaur_Impossible_Gpt_Security_Challenge](https://github.com/CyberAlbSecOP/MINOTAUR_Impossible_GPT_Security_Challenge) - MINOTAUR: The STRONGEST Secure Prompt EVER! Prompt Security Challenge, Impossible GPT Security, Prompts Cybersecurity, Prompting Vulnerab…
 - [OneCLI](https://github.com/onecli/onecli) - Open-source credential vault for AI agents. A Rust HTTP gateway intercepts agent requests and injects API credentials transparently, so agents never handle raw keys.
 - [Moa-Groq-Langchain-Securityspecialist](https://github.com/TheJ-Erk400/moa-groq-langchain-securityspecialist) - Mixture-of-Agents using Groq This Streamlit
