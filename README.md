@@ -485,6 +485,7 @@ There are many repositories to get started learning AI agents (thanks to [awesom
 There are so many places to learn how to build AI agents! Here are some course and cookbooks to help you along your journey.
 
 #### Online courses
+- [Agent Classroom: build, break and test a support agent in plain Python](https://agentclassroom.dev)
 - [Agentic Design Patterns built with Autogen](https://www.deeplearning.ai/short-courses/ai-agentic-design-patterns-with-autogen/)
 - [Agents Tools & Function Calling with Amazon Bedrock](https://www.youtube.com/watch?app=desktop&v=2L_XE6g3atI)
 - [AI Agents in LangGraph DeepLearning.AI](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)
