@@ -1560,6 +1560,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Llmtestforaccessibilitycheck_Chatgpt](https://github.com/AutoBugHunter/LLMTestForAccessibilityCheck_chatgpt) - Checking multiple LLM tools to generate code for a webpage and then prompting the tools to fix the accessibility issues in the webpage
 - [Localagent](https://github.com/PrAsAnNaRePo/LocalAgent) - opengpt is a open implementation of GPT agents.
 - [Macllm](https://github.com/appenz/macLLM) - Tool to integrate LLM's like GPT-3 with macOS
+- [Manifest](https://github.com/mnfst/llm-gateway) - An open-source AI router providing an OpenAI- and Anthropic-compatible endpoint with autofix for failed requests, fallback routing, and per-key spending limits
 - [Markdown_Llm](https://github.com/matweldon/markdown_llm) - A tool for interacting with an LLM in a markdown document
 - [Mastermind](https://github.com/theoforger/mastermind) - An LLM-powered CLI tool to help you be a better spymaster in Codenames
 - [Metorial](https://github.com/metorial/metorial) - Connect AI agents to 600+ integrations with a single interface - OAuth, scaling, and monitoring included
