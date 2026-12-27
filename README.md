@@ -1561,6 +1561,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Localagent](https://github.com/PrAsAnNaRePo/LocalAgent) - opengpt is a open implementation of GPT agents.
 - [Macllm](https://github.com/appenz/macLLM) - Tool to integrate LLM's like GPT-3 with macOS
 - [Markdown_Llm](https://github.com/matweldon/markdown_llm) - A tool for interacting with an LLM in a markdown document
+- [MartLLM](https://github.com/AL-Global-Org/martllm) - One OpenAI- and Anthropic-compatible API and remote MCP server for chat, image, video, music and speech models from many providers, with one prepaid balance. [github](https://github.com/AL-Global-Org/martllm) | [website](https://martllm.com) | [docs](https://martllm.com/docs/mcp)
 - [Mastermind](https://github.com/theoforger/mastermind) - An LLM-powered CLI tool to help you be a better spymaster in Codenames
 - [Metorial](https://github.com/metorial/metorial) - Connect AI agents to 600+ integrations with a single interface - OAuth, scaling, and monitoring included
 - [Mcp-Go](https://github.com/mark3labs/mcp-go) - A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources…
