@@ -1504,6 +1504,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Flotorch](https://github.com/FissionAI/FloTorch) - FloTorch is an open-source tool for optimizing Generative AI workloads on AWS. It automates RAG proof-of-concept development with feature…
 - [Flux](https://github.com/paradigmxyz/flux) - Graph-based LLM power tool for exploring many completions in parallel.
 - [Formfill](https://github.com/wdhorton/formfill) - FormFill is a CLI tool that uses LLMs to automatically fill out PDF forms.
+- [FreeQuota](https://freequota.pages.dev/) - Directory of 628 AI and developer services with verified free tiers (462 free), including AI agents and LLM APIs, with limits, card requirements and expiry re-checked daily against official sources. [website](https://freequota.pages.dev/) | [github](https://github.com/Alain314159/freequota)
 - [Funclip](https://github.com/modelscope/FunClip) - Open-source, accurate and easy-to-use video speech recognition & clipping tool, LLM based AI clipping intergrated.
 - [Function-Python-Ai-Langchain](https://github.com/Azure-Samples/function-python-ai-langchain) - Simple starting point function to host LangChains with LLMs and other tools in an Azure Function.
 - [Functionary](https://github.com/MeetKai/functionary) - Chat language model that can use tools and interpret the results
