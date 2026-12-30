@@ -514,6 +514,7 @@ AI agents are autonomous systems designed to perform tasks, make decisions, and 
 The key tools for building AI agents include benchmarks (to evaluate performance), datasets (to help fine-tune/train), frameworks (to build/deploy), LLM models (as an operating system for agents - e.g. GPT4), Prompt engineering (e.g. Chain-of-Thought), Tools (to achieve tasks), and Workflows (e.g. through tools like zapier). Each of these have their own section to make it easier to browse/find these components, and this is a rapidly growing area of interest in the community.
 
 ### Benchmarks
+- [AICC Bench](https://github.com/sunggukcha/aicc-bench) - Tests whether a voice assistant needs to search again during a call and when the caller hears the correct answer.
 - [Agentbench](https://github.com/THUDM/AgentBench) - A Comprehensive Benchmark to Evaluate LLMs as Agents (ICLR'24)
 - [Agentlab](https://github.com/ServiceNow/AgentLab) - AgentLab - An open-source framework for developing, testing, and benchmarking web agents on diverse tasks, designed for scalability and re…
 - [Agentops](https://github.com/AgentOps-AI/agentops) - Python SDK for AI agent monitoring, LLM cost tracking, benchmarking, and more. Integrates with most LLMs and agent frameworks like CrewAI…
@@ -561,6 +562,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Sphnx](https://github.com/haailabs/SPHNX) - SPHNX is a modular benchmark suite designed to evaluate and enhance the privacy management capabilities of Large Language Models (LLM)-ba…
 - [Stream-Bench](https://github.com/stream-bench/stream-bench) - We propose a pioneering benchmark to evaluate LLM agents' ability to improve over time in streaming scenarios
 - [Theagentcompany](https://github.com/TheAgentCompany/TheAgentCompany) - An agent benchmark with tasks in a simulated software company.
+- [TickCUA Boards](https://github.com/sunggukcha/tickcua) - Tests whether a screen agent can remember a brief alert and click the right job after a list reorders.
 - [Tiny-Llm-Benchmark](https://github.com/Zahidul-Islam/tiny-llm-benchmark) - A cost-effective LLM prompt benchmarking tool that helps AI agent builders choose the best model for optimal cost, performance and accuracy.
 - [Unixagentbench](https://github.com/kmrasmussen/unixagentbench) - benchmarking LLM-agents performing tasks on Unix
 - [Usability-Benchmarking-Framework-Project](https://github.com/staro190/Usability-Benchmarking-Framework-Project) - Evaluation of Software Manuals Using LLM-Powered GUI Agents - A Usability Benchmarking Framework
