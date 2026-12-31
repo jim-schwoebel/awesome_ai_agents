@@ -1270,6 +1270,7 @@ The key tools for building AI agents include benchmarks (to evaluate performance
 - [Fetchai](https://github.com/Harshpreetkaur98/FetchAI) - uAgents is a Python library by Fetch.ai for creating autonomous AI agents. It supports easy agent management, blockchain connectivity, an…
 - [Hauth](https://github.com/vaniiiii/hAUTH) - hAUTH is a security middleware solution that provides human oversight for AI agents.
 - [Invariant](https://github.com/invariantlabs-ai/invariant) - Helps you build better AI agents through debuggable unit testing
+- [JEV-Perspective-Video-Safety-Gate-MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Drop-in Google Perspective API migration and multimodal short-video safety gate MCP server for AI agents with 137 compliance/audit assets, offline self-tests, and stdio + Apify support. [github](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp)
 - [Kevlar-Anti-Leak-System-Prompts](https://github.com/CyberAlbSecOP/KEVLAR-Anti-Leak-System-Prompts) - Bullet-proof your custom GPT system prompt security with KEVLAR, the ultimate prompt protector against rules extraction, prompt injection…
 - [Linux-Security-Agent](https://github.com/microaisecurity/linux-security-agent) - Micro AI security agent
 - [Llm_Agents_Security](https://github.com/johnny22245/llm_agents_security) - This LLM agents deals with establishing AI security and safety.
