@@ -172,6 +172,7 @@ Here’s how you can grow your AI agent skills:
 - **For the Bold** - Experiment with advanced topics like multi-agent systems and cutting-edge design.  
 
 Don’t overthink it—just take the first step. 
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and uncover competitor content gaps.
 
 ### Repositories
 There are many repositories to get started learning AI agents (thanks to [awesome-ai-agents](https://github.com/slavakurilyak/awesome-ai-agents) for the list):
